@@ -1,0 +1,75 @@
+{
+  "tracking_stats": {
+    "active": 1,
+    "disappeared": 0,
+    "total": 1
+  },
+  "clothing_stats": {
+    "color_stats": {
+      "Gri": 0.5535233380318814,
+      "Siyah": 2.2820280975654192,
+      "Turuncu": 0.16444856440269937
+    },
+    "clothing_stats": {
+      "Gri T-shirt/Kazak": 1,
+      "Siyah Şort/Etek": 1,
+      "Siyah Ayakkabı": 1
+    },
+    "total_analyzed_persons": 1
+  },
+  "detailed_analysis": {
+    "person_001": {
+      "person_id": "person_001",
+      "clothing_items": [
+        {
+          "region": "ust_govde",
+          "type": "Gri T-shirt/Kazak",
+          "colors": [
+            [
+              "Gri",
+              0.5535233380318814
+            ],
+            [
+              "Siyah",
+              0.44647666196811864
+            ]
+          ]
+        },
+        {
+          "region": "alt_govde",
+          "type": "Siyah Şort/Etek",
+          "colors": [
+            [
+              "Siyah",
+              0.8888644849549747
+            ],
+            [
+              "Turuncu",
+              0.11113551504502525
+            ]
+          ]
+        },
+        {
+          "region": "ayak",
+          "type": "Siyah Ayakkabı",
+          "colors": [
+            [
+              "Siyah",
+              0.9466869506423259
+            ],
+            [
+              "Turuncu",
+              0.05331304935767411
+            ]
+          ]
+        }
+      ],
+      "dominant_colors": [],
+      "color_distribution": {
+        "Gri": 0.5535233380318814,
+        "Siyah": 2.2820280975654192,
+        "Turuncu": 0.16444856440269937
+      }
+    }
+  }
+}
